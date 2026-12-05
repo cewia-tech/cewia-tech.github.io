@@ -1,23 +1,63 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy policy — Weather Station Tech | CEWIA Tech</title>
-<link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="station.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — Weather Station Tech | CEWIA Tech</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="station.css">
 </head>
-<body>
-<main class="station">
-<nav aria-label="Language"><a href="privacy-pt.html" lang="pt-BR" hreflang="pt-BR">Português</a> <a href="privacy-en.html" lang="en" hreflang="en" aria-current="page">English</a> <a href="privacy-es.html" lang="es" hreflang="es">Español</a></nav>
-<p>Weather Station Tech · CEWIA Tech</p>
-<h1>Privacy policy</h1>
-<h2>Location and forecasts</h2>
-<p>When you choose a city or authorize approximate location, the app sends the selected coordinates to MET Norway over HTTPS to fetch forecasts. MET Norway states that it may log IP addresses and coordinates for direct requests. Device location is optional, requested on demand, and used in the foreground. <a href="https://docs.api.met.no/doc/TermsOfService.html">MET Norway</a></p>
-<h2>On-device data</h2>
-<p>Preferences, the selected location, cached forecasts, and history are stored on the device. Environmental sensors are optional and their readings are processed locally. You can clear app data in Android settings or uninstall the app.</p>
-<p>CEWIA Tech · <a href="mailto:cewia.tech@gmail.com">cewia.tech@gmail.com</a></p>
-<p><a href="en.html">Back to app</a></p>
-</main>
+<body class="station-product">
+  <header>
+    <img src="../assets/cewia-symbol.png" alt="" width="34" height="34">
+    <a href="../../">CEWIA Tech</a>
+  </header>
+  <main>
+    <nav aria-label="Language">
+      <a href="privacy-pt.html" lang="pt-BR" hreflang="pt-BR">Português</a>
+      <a href="privacy-en.html" lang="en" hreflang="en" aria-current="page">English</a>
+      <a href="privacy-es.html" lang="es" hreflang="es">Español</a>
+    </nav>
+    <div class="hero station-hero">
+      <img src="assets/icon.png" alt="" width="132" height="132">
+      <div>
+        <h1>Privacy policy</h1>
+        <p class="lead">Weather Station Tech</p>
+      </div>
+    </div>
+    <article class="card station-copy">
+      <p class="muted"><time datetime="2026-12-05">Last updated: December 5, 2026</time></p>
+      <p class="highlight">CEWIA Tech develops Weather Station Tech. This policy explains how the app uses location to retrieve forecasts and how you can manage the data stored on your device.</p>
+      <section>
+        <h2>Approximate location and manual selection</h2>
+        <p>Location permission is optional. The app requests approximate location only when you select “Use my location” and confirm the request. It makes a one-time reading in the foreground. The app does not request precise or background location.</p>
+        <p>You can also choose a city in the bundled GeoNames catalog without an internet connection or location permission. The app saves your last selection to restore the dashboard when reopened.</p>
+      </section>
+      <section>
+        <h2>What is sent to MET Norway</h2>
+        <p>When a forecast needs updating in online mode, the app sends the selected city's coordinates or your saved approximate coordinates directly to MET Norway over HTTPS. The request identifies the app and its version. MET Norway states that it logs IP addresses and coordinates from direct requests. MET Norway manages those logs. <a href="https://docs.api.met.no/doc/TermsOfService.html">MET Norway</a></p>
+        <p>If you enable “Offline only,” the app stops requesting new forecasts and uses the last saved forecast when available. Revoking permission prevents new device location readings. To replace a saved location, choose another city or clear the app's data.</p>
+      </section>
+      <section>
+        <h2>Sensors and on-device calculations</h2>
+        <p>When available, the device's pressure, ambient temperature, and humidity sensors provide local measurements. These readings and calculations for sunrise, sunset, and approximate Moon phase are processed on the device. Sensor readings are not sent to MET Norway.</p>
+      </section>
+      <section>
+        <h2>Storage, retention, and deletion</h2>
+        <p>The app stores preferences, the selected location, cached forecasts, and measurement and estimate history in app storage. History is limited to seven days, and expired records are removed when new samples are saved. Preferences and cached forecasts may remain until replaced or deleted.</p>
+        <p>To delete local data, open Android Settings, select the app, and choose Storage → Clear data. Uninstalling the app also removes the installation's local data. These actions do not delete records already held by MET Norway.</p>
+      </section>
+      <section>
+        <h2>Accounts, advertising, and security</h2>
+        <p>The app does not require an account and contains no advertising. It uses HTTPS to retrieve forecasts. CEWIA Tech does not operate an intermediary server that receives the app's coordinates or sensor measurements.</p>
+      </section>
+      <section>
+        <h2>Updates and contact</h2>
+        <p>If data handling changes, CEWIA Tech will update this policy at the same address. For privacy questions or inquiries about your data, email <a href="mailto:cewia.tech@gmail.com">cewia.tech@gmail.com</a>.</p>
+      </section>
+    </article>
+    <div class="station-links"><a href="en.html">Back to the app page</a></div>
+  </main>
+  <footer>CEWIA Tech · <a href="mailto:cewia.tech@gmail.com">cewia.tech@gmail.com</a></footer>
 </body>
 </html>

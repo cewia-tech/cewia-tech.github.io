@@ -1,23 +1,63 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidade — Estação Meteorológica Tech | CEWIA Tech</title>
-<link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="station.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidade — Estação Meteorológica Tech | CEWIA Tech</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="station.css">
 </head>
-<body>
-<main class="station">
-<nav aria-label="Language"><a href="privacy-pt.html" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a> <a href="privacy-en.html" lang="en" hreflang="en">English</a> <a href="privacy-es.html" lang="es" hreflang="es">Español</a></nav>
-<p>Estação Meteorológica Tech · CEWIA Tech</p>
-<h1>Política de privacidade</h1>
-<h2>Localização e previsão</h2>
-<p>Ao escolher uma cidade ou autorizar a localização aproximada, o app envia as coordenadas selecionadas ao MET Norway por HTTPS para obter a previsão. O MET Norway informa que pode registrar o endereço IP e as coordenadas nas consultas diretas. A localização do dispositivo é opcional, solicitada sob demanda e usada em primeiro plano. <a href="https://docs.api.met.no/doc/TermsOfService.html">MET Norway</a></p>
-<h2>Dados no aparelho</h2>
-<p>Preferências, localização selecionada, previsão em cache e históricos ficam armazenados no aparelho. Os sensores ambientais são opcionais e suas leituras são processadas localmente. Você pode apagar os dados nas configurações do Android ou desinstalar o app.</p>
-<p>CEWIA Tech · <a href="mailto:cewia.tech@gmail.com">cewia.tech@gmail.com</a></p>
-<p><a href="index.html">Voltar ao aplicativo</a></p>
-</main>
+<body class="station-product">
+  <header>
+    <img src="../assets/cewia-symbol.png" alt="" width="34" height="34">
+    <a href="../../">CEWIA Tech</a>
+  </header>
+  <main>
+    <nav aria-label="Idioma">
+      <a href="privacy-pt.html" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a>
+      <a href="privacy-en.html" lang="en" hreflang="en">English</a>
+      <a href="privacy-es.html" lang="es" hreflang="es">Español</a>
+    </nav>
+    <div class="hero station-hero">
+      <img src="assets/icon.png" alt="" width="132" height="132">
+      <div>
+        <h1>Política de privacidade</h1>
+        <p class="lead">Estação Meteorológica Tech</p>
+      </div>
+    </div>
+    <article class="card station-copy">
+      <p class="muted"><time datetime="2026-12-05">Última atualização: 5 de dezembro de 2026</time></p>
+      <p class="highlight">A CEWIA Tech desenvolve a Estação Meteorológica Tech. Esta política explica como o aplicativo usa a localização para buscar a previsão e como você pode controlar os dados que ficam no aparelho.</p>
+      <section>
+        <h2>Localização aproximada e escolha manual</h2>
+        <p>A permissão de localização é opcional. O aplicativo pede acesso à localização aproximada apenas quando você aciona «Usar minha localização» e confirma a solicitação. A leitura é pontual, em primeiro plano. O aplicativo não solicita localização precisa nem em segundo plano.</p>
+        <p>Você também pode escolher uma cidade no catálogo GeoNames incluído no app, mesmo sem internet e sem conceder permissão de localização. A última seleção é salva para restaurar o painel ao reabrir.</p>
+      </section>
+      <section>
+        <h2>O que é enviado ao MET Norway</h2>
+        <p>Quando a previsão precisa ser atualizada no modo online, o aplicativo envia diretamente ao MET Norway por HTTPS as coordenadas da cidade escolhida ou da localização aproximada salva. O pedido identifica o aplicativo e a versão. O MET Norway informa que registra o endereço IP e as coordenadas das consultas diretas. Esses registros são administrados pelo próprio fornecedor. <a href="https://docs.api.met.no/doc/TermsOfService.html">MET Norway</a></p>
+        <p>Se você ativar «Somente offline», o aplicativo deixa de solicitar novas previsões e usa a última previsão salva, quando disponível. Revogar a permissão impede novas leituras do aparelho. Para substituir uma posição já salva, escolha outra cidade ou limpe os dados do aplicativo.</p>
+      </section>
+      <section>
+        <h2>Sensores e cálculos no aparelho</h2>
+        <p>Quando disponíveis, os sensores de pressão, temperatura ambiente e umidade fornecem medições locais. Essas leituras e os cálculos de nascer e pôr do sol e fase aproximada da Lua são processados no aparelho. As leituras dos sensores não são enviadas ao MET Norway.</p>
+      </section>
+      <section>
+        <h2>Armazenamento, retenção e exclusão</h2>
+        <p>O aplicativo salva preferências, a localização selecionada, previsões em cache e históricos de medições e estimativas no armazenamento do app. O histórico é limitado a sete dias e os registros vencidos são descartados quando novas amostras são gravadas. Preferências e previsões em cache podem permanecer até serem substituídas ou apagadas.</p>
+        <p>Para apagar os dados locais, abra Configurações do Android, selecione o aplicativo e escolha Armazenamento → Limpar dados. A desinstalação também remove os dados locais da instalação. Essas ações não apagam registros já mantidos pelo MET Norway.</p>
+      </section>
+      <section>
+        <h2>Conta, publicidade e segurança</h2>
+        <p>O aplicativo não exige conta e não contém anúncios. O app usa HTTPS para consultar a previsão. A CEWIA Tech não opera um servidor intermediário para receber as coordenadas ou as medições dos sensores do aplicativo.</p>
+      </section>
+      <section>
+        <h2>Atualizações e contato</h2>
+        <p>Se o tratamento dos dados mudar, a CEWIA Tech atualizará esta política no mesmo endereço. Para tirar dúvidas de privacidade ou entrar em contato sobre seus dados, escreva para <a href="mailto:cewia.tech@gmail.com">cewia.tech@gmail.com</a>.</p>
+      </section>
+    </article>
+    <div class="station-links"><a href="index.html">Voltar à página do aplicativo</a></div>
+  </main>
+  <footer>CEWIA Tech · <a href="mailto:cewia.tech@gmail.com">cewia.tech@gmail.com</a></footer>
 </body>
 </html>

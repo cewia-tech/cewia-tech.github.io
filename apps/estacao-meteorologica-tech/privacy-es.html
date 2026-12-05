@@ -1,23 +1,63 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad — Estación Meteorológica Tech | CEWIA Tech</title>
-<link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="station.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad — Estación Meteorológica Tech | CEWIA Tech</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="station.css">
 </head>
-<body>
-<main class="station">
-<nav aria-label="Language"><a href="privacy-pt.html" lang="pt-BR" hreflang="pt-BR">Português</a> <a href="privacy-en.html" lang="en" hreflang="en">English</a> <a href="privacy-es.html" lang="es" hreflang="es" aria-current="page">Español</a></nav>
-<p>Estación Meteorológica Tech · CEWIA Tech</p>
-<h1>Política de privacidad</h1>
-<h2>Ubicación y pronóstico</h2>
-<p>Al elegir una ciudad o autorizar la ubicación aproximada, la aplicación envía las coordenadas seleccionadas a MET Norway mediante HTTPS para consultar el pronóstico. MET Norway indica que puede registrar la dirección IP y las coordenadas en las consultas directas. La ubicación del dispositivo es opcional, se solicita cuando se necesita y se usa en primer plano. <a href="https://docs.api.met.no/doc/TermsOfService.html">MET Norway</a></p>
-<h2>Datos en el dispositivo</h2>
-<p>Las preferencias, la ubicación seleccionada, el pronóstico guardado y los historiales se almacenan en el dispositivo. Los sensores ambientales son opcionales y sus lecturas se procesan localmente. Puedes borrar los datos en los ajustes de Android o desinstalar la aplicación.</p>
-<p>CEWIA Tech · <a href="mailto:cewia.tech@gmail.com">cewia.tech@gmail.com</a></p>
-<p><a href="es.html">Volver a la aplicación</a></p>
-</main>
+<body class="station-product">
+  <header>
+    <img src="../assets/cewia-symbol.png" alt="" width="34" height="34">
+    <a href="../../">CEWIA Tech</a>
+  </header>
+  <main>
+    <nav aria-label="Idioma">
+      <a href="privacy-pt.html" lang="pt-BR" hreflang="pt-BR">Português</a>
+      <a href="privacy-en.html" lang="en" hreflang="en">English</a>
+      <a href="privacy-es.html" lang="es" hreflang="es" aria-current="page">Español</a>
+    </nav>
+    <div class="hero station-hero">
+      <img src="assets/icon.png" alt="" width="132" height="132">
+      <div>
+        <h1>Política de privacidad</h1>
+        <p class="lead">Estación Meteorológica Tech</p>
+      </div>
+    </div>
+    <article class="card station-copy">
+      <p class="muted"><time datetime="2026-12-05">Última actualización: 5 de diciembre de 2026</time></p>
+      <p class="highlight">CEWIA Tech desarrolla Estación Meteorológica Tech. Esta política explica cómo la aplicación usa la ubicación para obtener el pronóstico y cómo puedes controlar los datos guardados en tu dispositivo.</p>
+      <section>
+        <h2>Ubicación aproximada y selección manual</h2>
+        <p>El permiso de ubicación es opcional. La aplicación pide acceso a la ubicación aproximada solo cuando eliges «Usar mi ubicación» y confirmas la solicitud. La lectura es puntual y se realiza en primer plano. La aplicación no solicita ubicación precisa ni en segundo plano.</p>
+        <p>También puedes elegir una ciudad en el catálogo GeoNames incluido, sin conexión a Internet ni permiso de ubicación. La aplicación guarda tu última selección para recuperar el panel al volver a abrirla.</p>
+      </section>
+      <section>
+        <h2>Qué se envía a MET Norway</h2>
+        <p>Cuando se necesita actualizar el pronóstico en línea, la aplicación envía directamente a MET Norway, mediante HTTPS, las coordenadas de la ciudad seleccionada o de la ubicación aproximada guardada. La solicitud identifica la aplicación y su versión. MET Norway informa que registra las direcciones IP y las coordenadas de las consultas directas. El proveedor administra esos registros. <a href="https://docs.api.met.no/doc/TermsOfService.html">MET Norway</a></p>
+        <p>Si activas «Solo sin conexión», la aplicación deja de solicitar nuevos pronósticos y usa el último pronóstico guardado cuando esté disponible. Revocar el permiso impide nuevas lecturas del dispositivo. Para sustituir una ubicación guardada, elige otra ciudad o borra los datos de la aplicación.</p>
+      </section>
+      <section>
+        <h2>Sensores y cálculos en el dispositivo</h2>
+        <p>Cuando están disponibles, los sensores de presión, temperatura ambiente y humedad del dispositivo proporcionan mediciones locales. Estas lecturas y los cálculos del amanecer, el atardecer y la fase aproximada de la Luna se procesan en el dispositivo. Las lecturas de los sensores no se envían a MET Norway.</p>
+      </section>
+      <section>
+        <h2>Almacenamiento, conservación y eliminación</h2>
+        <p>La aplicación guarda las preferencias, la ubicación seleccionada, los pronósticos en caché y el historial de mediciones y estimaciones en el almacenamiento de la aplicación. El historial se limita a siete días y los registros vencidos se eliminan al guardar nuevas muestras. Las preferencias y los pronósticos en caché pueden permanecer hasta que se sustituyan o eliminen.</p>
+        <p>Para borrar los datos locales, abre los ajustes de Android, selecciona la aplicación y elige Almacenamiento → Borrar datos. Desinstalar la aplicación también elimina los datos locales de la instalación. Estas acciones no borran los registros que ya conserva MET Norway.</p>
+      </section>
+      <section>
+        <h2>Cuentas, publicidad y seguridad</h2>
+        <p>La aplicación no requiere una cuenta ni contiene publicidad. Usa HTTPS para obtener el pronóstico. CEWIA Tech no opera un servidor intermediario que reciba las coordenadas o las mediciones de los sensores de la aplicación.</p>
+      </section>
+      <section>
+        <h2>Actualizaciones y contacto</h2>
+        <p>Si cambia el tratamiento de datos, CEWIA Tech actualizará esta política en la misma dirección. Para consultas sobre privacidad o sobre tus datos, escribe a <a href="mailto:cewia.tech@gmail.com">cewia.tech@gmail.com</a>.</p>
+      </section>
+    </article>
+    <div class="station-links"><a href="es.html">Volver a la página de la aplicación</a></div>
+  </main>
+  <footer>CEWIA Tech · <a href="mailto:cewia.tech@gmail.com">cewia.tech@gmail.com</a></footer>
 </body>
 </html>
